@@ -45,20 +45,32 @@
 위치 : [com.fqxd.gftools.MainActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/MainActivity.java)  
 
 ~~(이미지 추가바람)~~
-#### (!주의 : 해당 기능은 인터넷이 필요합니다)
+**(!주의 : 해당 기능은 인터넷이 필요합니다)**
 XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국어는 지원되지 않습니다.
 
 ## 4. 소전 클라이언트 자동 압축해제
 위치 : [com.fqxd.gftools.features.DecActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/features/DecActivity.java)
 
-#### (!주의 : 이 기능은 저장용량, 알수 없는 앱 설치 권한이 필요합니다.)
+**(!주의 : 이 기능은 저장용량, 알수 없는 앱 설치 권한이 필요합니다.)**  
 ![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/decom.jpg)
 
 **사용법 :** 
 1. "..."을 클릭한다.
-2. 원하는 패키지명 [^패키지명 목록] 을 선택한다. 
+2. 원하는 패키지명을 선택한다. 
 3. "start patch" 버튼을 누른다.
-4. 앱 설치 화면이 나타나면, "설치" 를 눌러 압출해제 클라를 설치해준다.
+4. 앱 설치 화면이 나타나면, "설치" 를 눌러 압축해제 클라를 설치해준다.
+
+## 5. XAPK Installer
+위치 : [com.fqxd.gftools.features.xapk](https://github.com/choiman1559/Girls-Frontline-Tools/tree/master/app/src/main/java/com/fqxd/gftools/features/xapk)  
+  
+**(!주의 : 이 기능은 저장용량 권한이 필요합니다.)**  
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/xapk.png)
+
+**사용법 :** 
+1. 원하는 Xapk 파일을 선택한다. 
+2. "yes" 버튼을 누른다.
+3. "Attention" 이라는 창이 나오면, "Install" 버튼을 누른다.
+3. 앱 설치 화면이 나타나면, "설치" 를 눌러 앱을 설치해준다.
 
 ## 13. 참고
 
