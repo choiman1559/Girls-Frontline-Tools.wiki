@@ -1,3 +1,4 @@
+> (모바일로 보는것을 추천드립니다.)
 # 소전툴즈 Wiki
 
 ### 목차 
@@ -71,6 +72,33 @@ XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국�
 2. "yes" 버튼을 누른다.
 3. "Attention" 이라는 창이 나오면, "Install" 버튼을 누른다.
 3. 앱 설치 화면이 나타나면, "설치" 를 눌러 앱을 설치해준다.
+
+## 6. TEXTKR 패쳐
+위치 : [com.fqxd.gftools.features.txt](https://github.com/choiman1559/Girls-Frontline-Tools/tree/master/app/src/main/java/com/fqxd/gftools/features/txt)
+
+**(!주의 : 이 기능은 저장용량 권한이 필요합니다.)**
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/textkr.png)
+
+**사용법 :** 
+1. 원하는 *ab 파일을 선택한다. 
+2. "..."을 클릭한다.
+3. 원하는 패키지명을 선택한다. 
+4. "start patch" 버튼을 누른다.
+
+## 7. 소전사전 포터블
+위치 : [com.fqxd.gftools.features.gfd](https://github.com/choiman1559/Girls-Frontline-Tools/tree/master/app/src/main/java/com/fqxd/gftools/features/gfd)
+
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/gfdlc.jpg)
+
+**사용법 :** 
+1. 원하는 정보를 클릭한다.
+
+# 8. 자스런 계산기
+위치 : [com.fqxd.gftools.features.JasActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/features/JasActivity.java)  
+  
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/zas.jpg)
+  
+[참조](https://gall.dcinside.com/mgallery/board/view/?id=micateam&no=836023)  
 
 ## 13. 참고
 
