@@ -13,6 +13,7 @@
 10. 소전 군수알리미(패킷)
 11. 소전 자동 검열해제 툴
 12. 소전 성대패쳐
+13. 참고
 
 ## 1. 개요
 ![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/icon.png)  
@@ -38,5 +39,33 @@
 * 소전 성대패쳐
 * 업데이트 확인
 * 오픈소스 라이센스 정보
+* 소전 클라 관리 툴
 
 ## 3. XD 고객센터
+위치 : [com.fqxd.gftools.MainActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/MainActivity.java)  
+
+~~(이미지 추가바람)~~
+#### (!주의 : 해당 기능은 인터넷이 필요합니다)
+XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국어는 지원되지 않습니다.
+
+## 4. 소전 클라이언트 자동 압축해제
+위치 : [com.fqxd.gftools.features.DecActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/features/DecActivity.java)
+
+#### (!주의 : 이 기능은 저장용량, 알수 없는 앱 설치 권한이 필요합니다.)
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/decom.jpg)
+
+**사용법 :** 
+1. "..."을 클릭한다.
+2. 원하는 패키지명 [^패키지명 목록] 을 선택한다. 
+3. "start patch" 버튼을 누른다.
+4. 앱 설치 화면이 나타나면, "설치" 를 눌러 압출해제 클라를 설치해준다.
+
+## 13. 참고
+
+**패키지명 목록 :**
+* 중섭 : com.digitalsky.girlsfrontline.cn.uc  
+* 비리섭 : com.digitalsky.girlsfrontline.cn.bili  
+* 글섭 : com.sunborn.girlsfrontline.en  
+* 일섭 : com.sunborn.girlsfrontline.jp  
+* 중섭 : tw.txwy.and.snqx  
+* 한섭 : kr.txwy.and.snqx  
