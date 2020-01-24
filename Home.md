@@ -14,7 +14,8 @@
 10. 소전 군수알리미(패킷)
 11. 소전 자동 검열해제 툴
 12. 소전 성대패쳐
-13. 참고
+13. 소전 클라 관리 툴 
+14. 참고
 
 ## 1. 개요
 ![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/icon.png)  
@@ -100,7 +101,7 @@ XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국�
   
 [참조](https://gall.dcinside.com/mgallery/board/view/?id=micateam&no=836023)  
 
-## 13. 참고
+## 14. 참고
 
 **패키지명 목록 :**
 * 중섭 : com.digitalsky.girlsfrontline.cn.uc  
