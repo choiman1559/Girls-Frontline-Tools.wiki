@@ -46,9 +46,9 @@
 ## 3. XD 고객센터
 위치 : [com.fqxd.gftools.MainActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/MainActivity.java)  
 
-~~(이미지 추가바람)~~
-**(!주의 : 해당 기능은 인터넷이 필요합니다)**
-XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국어는 지원되지 않습니다.
+~~(이미지 추가바람)~~  
+**(!주의 : 해당 기능은 인터넷이 필요합니다)**  
+XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국어는 지원되지 않습니다.  
 
 ## 4. 소전 클라이언트 자동 압축해제
 위치 : [com.fqxd.gftools.features.DecActivity.java](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/app/src/main/java/com/fqxd/gftools/features/DecActivity.java)
