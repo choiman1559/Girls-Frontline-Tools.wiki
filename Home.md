@@ -101,6 +101,29 @@ XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국�
   
 [참조](https://gall.dcinside.com/mgallery/board/view/?id=micateam&no=836023)  
 
+## 9. 소전 군수알리미  
+
+위치 : [com.fqxd.gftools.alarm.alarm](https://github.com/choiman1559/Girls-Frontline-Tools/tree/master/app/src/main/java/com/fqxd/gftools/alarm/alarm)
+
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/alarm.png)
+
+**각 부위별 명칭**  
+* (1) 알람 선택창
+* (2) 선택된 군수지역
+* (3) 예상 소요 시간  
+* (4) 예상 종료 시각  
+* (5) 알람 켜기/끄기
+* (6) 알람 자동 보정(개발중)
+* (7) 알람 삭제
+* (8) 알람 수정
+* (9) 알람 추가
+* (10) 알람 이름
+* (11) 타겟 패키지명
+* (12) 지역
+* (13) 세부
+* (14) 취소
+* (15) 저장  
+
 ## 14. 참고
 
 **패키지명 목록 :**
