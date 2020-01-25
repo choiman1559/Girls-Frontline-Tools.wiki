@@ -126,6 +126,22 @@ XD 글로벌이 제공하는 고객센터 기능과 동일한 것으로, 한국�
 
 ## 10. 소전 군수 알리미(패킷)
 
+위치 : [com.fqxd.gftools.alarm.palarm](https://github.com/choiman1559/Girls-Frontline-Tools/tree/master/app/src/main/java/com/fqxd/gftools/alarm/palarm)
+
+**(!주의 : 이 기능은 저장용량, 다른 앱 위에 그리기 권한이 필요합니다.)**  
+
+![](https://github.com/choiman1559/Girls-Frontline-Tools/blob/master/wiki/palarm.png)
+
+**각 부의 명칭**
+* (1) 패킷 수집 VPN On/Off
+* (2) 알람 리스트
+* (3) 선택된 지역
+* (4) 예상 소요 시간  
+* (5) 예상 종료 시각  
+* (6) 알람 삭제
+* (7) 패킷 캐쉬 제거
+* (8) 알람 리스트 새로고침
+
 ## 11. 소전 자동 검열해제 툴  
 
 ## 12. 소전 성대패쳐  
